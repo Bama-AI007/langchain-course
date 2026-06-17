@@ -4,7 +4,7 @@ load_dotenv()
 
 def main():
     print("Hello from langchain-course!")
-    #test env 
+    #New comment added
     print(os.environ.get("OPENAI_API_KEY"))
 
 if __name__ == "__main__":
